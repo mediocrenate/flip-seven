@@ -1,0 +1,170 @@
+/* GENERAL STYLES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #004D7A;
+}
+
+summary {
+	font-size: 1.17em;
+	font-weight: bold;
+	vertical-align: middle;
+
+	}
+
+header {
+  background: #09203F;
+  padding: 10px;
+  text-align: center;
+  color: #f4f4f4;
+  border-bottom: 5px #d5b85a solid
+}
+
+hr {
+	margin: 5px 5px 5px 5px;
+}
+input[type="button"] {
+	font-size: 20px;
+	padding: 5px;
+	
+}
+
+.card {
+	background: blue;
+	color: #fff;
+	border: 2px black solid;
+	right-padding: 22px;
+}
+
+.tooltip-inner {
+	white-space: pre-line;
+}
+
+.bust {
+	background-color: red !important;
+}
+
+.cashout {
+	background-color: green !important;
+}
+
+.winner {
+	background-color: cyan !important;
+}
+
+.active {
+	border-color: blue !important;
+	border-style: dashed !important;
+}
+footer {
+	margin: auto;
+	padding: auto;
+	text-align: center;
+	color: #f4f4f4;
+}
+
+label{
+	vertical-align: middle;
+	overflow-wrap: anywhere;
+}
+
+i {
+	padding: auto;
+	margin: auto;
+	width: 128px;
+}
+
+/* MODIFIERS */
+.centered {
+	place-self: center;
+}
+
+.strong {
+	font-weight: bold;
+}
+
+.warning {
+	background: #f76d6f !important;
+	color: #000;
+}
+
+/* GENERAL OBJECTS */
+.container {
+	background-color: #f4f4f4;
+	border: 5px #999 solid;
+	border-radius: 15px;
+	width: 80%;
+	width: 80%;
+	margin: 0.5em auto;
+	padding: 1em 2em;
+	}
+
+.button{
+	background: #333;
+	color: #fff;
+	border-radius: 5px;
+	padding: 2px;
+	margin: auto;
+}	
+
+/* SPECIFIC OBJECTS */
+.reset-button {
+	margin: 2px;
+	
+}
+
+.load-preset-button{
+	width: 12em;
+	padding: 1px;
+}
+
+input[disabled="TRUE"]:not(.warning) {
+	background: #ddd;
+	color: #111;
+}
+
+/* REACTIVITY */
+
+.button:hover {
+	background: #555;
+}
+
+/* GRID OBJECTS */
+
+.preset-grid{
+	display: grid;
+	grid-template-columns: max-content max-content max-content max-content auto;
+	column-gap: 0.5em;
+	row-gap: 0.5em;
+}
+
+.variable-grid{
+	display: grid;
+	grid-template-columns: max-content max-content max-content max-content max-content max-content auto;
+	column-gap: 0.5em;
+	row-gap: 0.5em;
+	
+}
+
+.row{
+	background-color: #000;
+	display: contents;
+}
+
+div.right-border {
+	display: contents;
+	background-color: blue;
+	padding: 3px;
+	margin: 1px;
+}
+label.right-border {
+	padding: 0px;
+	margin: 0px;
+}
