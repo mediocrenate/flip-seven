@@ -1,13 +1,6 @@
-var deck = [];
+var deck = [1,1,2,3,4,5,6,7,8,9,10,11,12,1,1,1,1,1,1,9];
 var mult = 1;
-for (let i = 0; i <= 12; i++) {
-	deck[i] = i*mult;
-}
-deck[0] = 1*mult;
-for (let i = 13; i <= 18; i++) {
-	deck[i] = 1*mult;
-}
-deck[19] = 9*mult;
+
 //-DECK 0-12 are NUMBER CARDS-//
 //-DECK 13-17 are +(i-12)*2 -//
 //-DECK 18 is x2 card //
@@ -174,14 +167,7 @@ function deckSize() {
 }
 
 function resetDeck() {
-	for (let i = 0; i <= 12; i++) {
-		deck[i] = i;
-	}
-	deck[0] = 1;
-	for (let i = 13; i <= 18; i++) {
-		deck[i] = 1;
-	}
-	deck[19] = 9;
+	deck = [1,1,2,3,4,5,6,7,8,9,10,11,12,1,1,1,1,1,1,9];
 }
 
 function drawFromDeck(h, index) {
